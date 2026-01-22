@@ -7,7 +7,7 @@ import { buscar, atualizar, cadastrar } from "../../../services/Service";
 
 function FormTema() {
     
-    const navigate = useNavigate();
+const navigate = useNavigate();
 
 const [tema, setTema] = useState<Tema>({} as Tema)
 
@@ -102,14 +102,14 @@ async function gerarNovoTema(e: FormEvent<HTMLFormElement>) {
                 onSubmit={gerarNovoTema}
             >
                 <div className="flex flex-col gap-2">
-                    <label htmlFor="descricao">Descrição do Tema</label>
+                    <label htmlFor="describle">Descrição do Tema</label>
                     <input
                         type="text"
                         placeholder="Descreva aqui seu tema"
-                        name="descricao"
+                        name="describle"
                         className="border-2 border-slate-700 rounded p-2"
-                        value={tema.descricao || ""}
-                        onChange={atualizarEstado}
+                        value={tema.describle}
+                        onChange={(e:ChangeEvent<HTMLInputElement>)=>atualizarEstado(e)}
                     />
                 </div>
 
